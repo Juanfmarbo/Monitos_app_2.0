@@ -1,0 +1,16 @@
+# Framework junto al servidor ASGI para correr la API
+fastapi
+uvicorn[standard]
+# ORM para manejar tablas de postgreSQL
+sqlalchemy
+psycopg2-binary
+#validacion de json
+pydantic[email]
+#generacion y validacion de tokens
+pyjwt
+#hash de contraseñas
+pwdlib[argon2]
+#para cargar la URL de la base de datos
+python-dotenv
+
+networkx
